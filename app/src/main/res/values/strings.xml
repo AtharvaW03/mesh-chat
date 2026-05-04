@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MeshChat</string>
+    <string name="mesh_service_notification_content">Connected to %1$d peers</string>
+    <string name="mesh_service_channel_name">Mesh Service</string>
+    <string name="mesh_service_channel_desc">Keeps BLE mesh networking active in the background</string>
+    <string name="notification_action_quit">Quit MeshChat</string>
+</resources>
